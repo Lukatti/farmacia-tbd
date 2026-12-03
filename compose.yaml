@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: farmacia
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${LOCAL_DB_PASSWORD:?Completar LOCAL_DB_PASSWORD en .env}
+    ports:
+      - "127.0.0.1:54339:5432"
+    volumes:
+      - farmacia_demo:/var/lib/postgresql
+      - ./sql/fase3_instalacion_completa.sql:/docker-entrypoint-initdb.d/01-farmacia.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d farmacia"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  farmacia_demo:

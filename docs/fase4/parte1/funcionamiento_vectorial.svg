@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="640" viewBox="0 0 850 640">
+<rect width="850" height="640" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#426177"/></marker></defs>
+<text x="425" y="30" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="bold" fill="#173f59">Funcionamiento de una base de datos vectorial</text>
+<text x="200" y="77" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="bold" fill="#173f59">Preparación del contenido</text>
+<text x="650" y="77" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="bold" fill="#173f59">Consulta del usuario</text>
+<rect x="30" y="105" width="340" height="92" rx="10" fill="#eef4f8" stroke="#52778f" stroke-width="1.7"/>
+<text x="200" y="134" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#173f59">Documentos de origen</text>
+<text x="200" y="160" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Texto, imágenes u otros datos</text>
+<text x="200" y="183" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Identificador y procedencia</text>
+<rect x="30" y="230" width="340" height="92" rx="10" fill="#eef4f8" stroke="#52778f" stroke-width="1.7"/>
+<text x="200" y="259" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#173f59">Preparación</text>
+<text x="200" y="285" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Limpiar y dividir el contenido</text>
+<text x="200" y="308" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Conservar contexto y metadatos</text>
+<rect x="30" y="355" width="340" height="92" rx="10" fill="#eef4f8" stroke="#52778f" stroke-width="1.7"/>
+<text x="200" y="384" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#173f59">Generación de embeddings</text>
+<text x="200" y="410" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Codificador del contenido</text>
+<text x="200" y="433" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Vector y versión del modelo</text>
+<rect x="30" y="480" width="340" height="92" rx="10" fill="#e2edf4" stroke="#52778f" stroke-width="1.7"/>
+<text x="200" y="509" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#173f59">Base vectorial</text>
+<text x="200" y="535" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Vectores, índices y metadatos</text>
+<text x="200" y="558" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Referencia al contenido original</text>
+<rect x="480" y="105" width="340" height="92" rx="10" fill="#eef4f8" stroke="#52778f" stroke-width="1.7"/>
+<text x="650" y="134" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#173f59">Entrada de consulta</text>
+<text x="650" y="160" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Texto o imagen del usuario</text>
+<text x="650" y="183" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Condiciones de búsqueda</text>
+<rect x="480" y="230" width="340" height="92" rx="10" fill="#eef4f8" stroke="#52778f" stroke-width="1.7"/>
+<text x="650" y="259" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#173f59">Embedding de consulta</text>
+<text x="650" y="285" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Codificador compatible</text>
+<text x="650" y="308" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Espacio de representación común</text>
+<rect x="480" y="355" width="340" height="92" rx="10" fill="#eef4f8" stroke="#52778f" stroke-width="1.7"/>
+<text x="650" y="384" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#173f59">Búsqueda por similitud</text>
+<text x="650" y="410" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Comparar vectores y filtrar</text>
+<text x="650" y="433" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Seleccionar los vecinos cercanos</text>
+<rect x="480" y="480" width="340" height="92" rx="10" fill="#e9f3ed" stroke="#52778f" stroke-width="1.7"/>
+<text x="650" y="509" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#173f59">Resultados top-k</text>
+<text x="650" y="535" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">Contenido, identificadores</text>
+<text x="650" y="558" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#273c49">y puntuaciones de similitud</text>
+<path d="M200,201 L200,224" fill="none" stroke="#426177" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M200,326 L200,349" fill="none" stroke="#426177" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M200,451 L200,474" fill="none" stroke="#426177" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M650,201 L650,224" fill="none" stroke="#426177" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M650,326 L650,349" fill="none" stroke="#426177" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M650,451 L650,474" fill="none" stroke="#426177" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M370,526 L425,526 L425,401 L478,401" fill="none" stroke="#426177" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="425" y="610" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#3d5260">La aplicación presenta los resultados o los utiliza como contexto.</text>
+</svg>

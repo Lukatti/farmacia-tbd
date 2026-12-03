@@ -1,0 +1,29 @@
+FASE 4 — GRUPO 5
+
+PARA IMPRIMIR
+ docs/fase4/informe_fase4.pdf
+ Contiene la parte I (investigación) y la parte II (interfaces).
+
+PARA EDITAR
+ docs/fase4/informe_fase4.docx
+ Informe unificado con portada, índice y numeración continua.
+
+PARA LA EXPOSICIÓN
+ docs/fase4/guia_exposicion.pdf
+ docs/fase4/guia_exposicion.txt
+
+CÓDIGO Y EJECUCIÓN
+ Ver README.md. Crear el entorno Python e instalar requirements.txt.
+ Crear .env a partir de .env.example y configurar la conexión de Supabase.
+ El archivo privado .env y sus contraseñas no se incluyen en esta entrega.
+ Iniciar con ./iniciar.sh y abrir http://127.0.0.1:8501.
+
+VERIFICACIÓN
+ 11 pruebas aprobadas en Supabase; 36 vistas comprobadas.
+ Las pruebas se revirtieron y el contenido de las tablas quedó conservado.
+ Ver docs/fase4/parte2/pruebas_supabase.txt y verificacion_supabase.json.
+ Las secuencias pueden dejar saltos de identificadores después de ROLLBACK.
+
+BASE LOCAL OPCIONAL
+ compose.yaml usa sql/fase3_instalacion_completa.sql para preparar una copia
+ local. Ese archivo no debe ejecutarse sobre el proyecto existente en Supabase.

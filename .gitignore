@@ -1,0 +1,15 @@
+# Perfiles temporales de conversión de documentos.
+.lo-profile/
+~$*
+.~lock.*#
+
+# Entorno local de las interfaces.
+.venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/artifacts/

@@ -1,0 +1,68 @@
+FASE 4 — GUÍA BREVE PARA LA EXPOSICIÓN
+Grupo 5 · Cadena de Farmacias
+
+1. Antes de empezar
+Abre una terminal en la carpeta del proyecto y ejecuta ./iniciar.sh.
+Abre http://127.0.0.1:8501 y comprueba que la barra lateral diga Supabase.
+La conexión del archivo .env debe estar preparada en esa computadora.
+No muestres ese archivo durante la exposición.
+
+2. Presentación de las tecnologías (30 segundos)
+«Usamos Python y Streamlit para construir los formularios y Psycopg para
+conectarlos a PostgreSQL alojado en Supabase. Reutilizamos las tablas,
+relaciones, triggers y bitácoras de la fase anterior».
+
+3. Sucursales y empleados (1 minuto)
+En Farmacias y empleados, consulta las sucursales y busca una por nombre.
+Abre Empleados y muestra el formulario Registrar: datos personales,
+sucursal, cargo y cuenta. Explica que empleado y cuenta se guardan juntos.
+Puedes mostrar Editar y Eliminar sin enviar el formulario.
+
+4. Productos e inventario (1 minuto)
+Muestra el formulario de Productos y sus precios.
+En Medicamentos, explica que se selecciona un producto y se añaden
+vencimiento, acción terapéutica y laboratorio.
+En Inventario, filtra una sucursal y anota la cantidad de un producto que
+vayas a utilizar en la demostración de venta.
+
+5. Venta completa (2 minutos)
+Selecciona un usuario de operación: identifica al autor de las bitácoras;
+no es un inicio de sesión.
+En Ventas, elige la misma sucursal, un empleado de esa sucursal y cliente
+opcional. Selecciona el producto anterior y agrega una unidad al carrito.
+Si existe un descuento vigente, puedes elegirlo; si no, deja Sin descuento.
+Muestra el precio, subtotal y total. Pulsa Registrar venta UNA VEZ.
+Esta acción sí registra una venta real en la base del grupo.
+Anota su número y consulta la venta en Consultar ventas.
+Vuelve al Inventario, pulsa Actualizar datos y comprueba la unidad descontada.
+En Supabase, abre farmacia.auditoria y filtra entidad_aud = venta y
+clave_registro_aud = número de venta para mostrar usuario y total.
+Para explicar el rechazo por stock insuficiente usa las pruebas incluidas:
+la venta fallida revierte cabecera, detalles, descuento de stock y bitácoras.
+
+6. Administración (1 minuto)
+Clientes: búsqueda y formulario de registro o edición.
+Descuentos: porcentaje, fechas, producto y sucursal.
+Planillas salariales: sueldo base, antigüedad, bonos y descuentos;
+PostgreSQL calcula total ganado y total a cobrar.
+Usuarios: estado, rol y cambio de contraseña. Las contraseñas no aparecen
+en los listados. Una cuenta nueva se crea desde Empleados.
+
+7. Cierre y material que se entrega (30 segundos)
+Explica que las operaciones respetan las claves foráneas existentes y que
+los registros con historial relacionado no siempre pueden eliminarse.
+Presenta la investigación de la parte I, el informe de interfaces de la
+parte II, sus capturas, el código y las instrucciones de ejecución.
+
+Archivos principales:
+- parte1/investigacion_bases_datos_vectoriales.pdf y .docx
+- parte2/informe_interfaces.pdf y .docx
+- parte2/evidencias/: capturas de las once interfaces
+- parte2/pruebas_supabase.txt: resultado de las pruebas
+- parte2/verificacion_supabase.json: comprobación del contenido de tablas
+
+Para otro equipo:
+Instalar Python, crear .venv, instalar requirements.txt, copiar .env.example
+a .env, configurar la conexión y ejecutar ./iniciar.sh.
+Para Windows: usar .venv\Scripts\python -m streamlit run interfaces/app.py.
+La base de Supabase requiere conexión a Internet.

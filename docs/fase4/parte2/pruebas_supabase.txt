@@ -1,0 +1,19 @@
+test_all_sections_and_actions_render (test_interface.InterfaceScreens.test_all_sections_and_actions_render) ... Pantallas verificadas: 36
+ok
+test_catalog_crud_and_composite_inventory_key (test_workflows.PharmacyWorkflows.test_catalog_crud_and_composite_inventory_key) ... ok
+test_discount_is_applied_and_expired_discount_rolls_back (test_workflows.PharmacyWorkflows.test_discount_is_applied_and_expired_discount_rolls_back) ... ok
+test_employee_is_created_with_user_and_can_be_deleted_as_pair (test_workflows.PharmacyWorkflows.test_employee_is_created_with_user_and_can_be_deleted_as_pair) ... ok
+test_insufficient_stock_rolls_back_header (test_workflows.PharmacyWorkflows.test_insufficient_stock_rolls_back_header) ... ok
+test_invalid_price_is_rejected_by_database (test_workflows.PharmacyWorkflows.test_invalid_price_is_rejected_by_database) ... ok
+test_referenced_branch_is_not_deleted (test_workflows.PharmacyWorkflows.test_referenced_branch_is_not_deleted) ... ok
+test_salary_generated_totals (test_workflows.PharmacyWorkflows.test_salary_generated_totals) ... ok
+test_sale_updates_stock_total_and_audits (test_workflows.PharmacyWorkflows.test_sale_updates_stock_total_and_audits) ... ok
+test_second_line_failure_reverts_first_line_stock_and_audits (test_workflows.PharmacyWorkflows.test_second_line_failure_reverts_first_line_stock_and_audits) ... ok
+test_unknown_column_cannot_be_written (test_workflows.PharmacyWorkflows.test_unknown_column_cannot_be_written) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 186.521s
+
+OK
+
+Contenido de tablas conservado: True

@@ -1,0 +1,169 @@
+{
+  "fecha_utc": "2026-12-03T02:49:36.496881+00:00",
+  "entorno": "Supabase",
+  "postgresql": "17.11",
+  "pruebas_ejecutadas": 11,
+  "fallos": 0,
+  "errores": 0,
+  "omitidas": 0,
+  "datos_restaurados": true,
+  "tablas": [
+    {
+      "tabla": "auditoria",
+      "filas_antes": 44,
+      "filas_despues": 44,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "cargo",
+      "filas_antes": 3,
+      "filas_despues": 3,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "categoria",
+      "filas_antes": 4,
+      "filas_despues": 4,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "ciudad",
+      "filas_antes": 3,
+      "filas_despues": 3,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "ciudad_farmaceutico",
+      "filas_antes": 3,
+      "filas_despues": 3,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "cliente",
+      "filas_antes": 6,
+      "filas_despues": 6,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "descuento",
+      "filas_antes": 2,
+      "filas_despues": 2,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "detalle_venta",
+      "filas_antes": 126,
+      "filas_despues": 126,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "empleado",
+      "filas_antes": 11,
+      "filas_despues": 11,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "empleado_turno",
+      "filas_antes": 12,
+      "filas_despues": 12,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "laboratorio",
+      "filas_antes": 2,
+      "filas_despues": 2,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "medicamento",
+      "filas_antes": 6,
+      "filas_despues": 6,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "medicamento_monodroga",
+      "filas_antes": 7,
+      "filas_despues": 7,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "monodroga",
+      "filas_antes": 6,
+      "filas_despues": 6,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "permiso",
+      "filas_antes": 11,
+      "filas_despues": 11,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "producto",
+      "filas_antes": 8,
+      "filas_despues": 8,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "respaldo_empleado_turno_antes_correccion",
+      "filas_antes": 10,
+      "filas_despues": 10,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "respaldo_venta_antes_correccion",
+      "filas_antes": 50,
+      "filas_despues": 50,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "rol",
+      "filas_antes": 4,
+      "filas_despues": 4,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "rol_permiso",
+      "filas_antes": 23,
+      "filas_despues": 23,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "salario",
+      "filas_antes": 22,
+      "filas_despues": 22,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "stock",
+      "filas_antes": 32,
+      "filas_despues": 32,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "sucursal",
+      "filas_antes": 4,
+      "filas_despues": 4,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "turno",
+      "filas_antes": 3,
+      "filas_despues": 3,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "usuario",
+      "filas_antes": 11,
+      "filas_despues": 11,
+      "contenido_igual": true
+    },
+    {
+      "tabla": "venta",
+      "filas_antes": 52,
+      "filas_despues": 52,
+      "contenido_igual": true
+    }
+  ],
+  "nota": "Transacciones revertidas. Las secuencias de identificadores pueden avanzar aunque se reviertan los registros."
+}
